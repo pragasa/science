@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#10151c">
+    <meta name="description" content="A collection of wireless research project resources.">
+    <title>Signal Lab — Resources</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Signal Lab home">
+        <span class="brand-mark" aria-hidden="true">S</span>
+        <span>signal<span class="brand-light">lab</span></span>
+      </a>
+      <a class="header-link" href="#resources">Explore resources <span aria-hidden="true">↘</span></a>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="page-title">
+        <p class="eyebrow"><span class="status-dot"></span> PROJECT RESOURCE COLLECTION</p>
+        <h1 id="page-title">Explore the<br><span>wireless world.</span></h1>
+        <p class="hero-copy">A hand-picked collection of project, video, and source links for wireless experimentation.</p>
+        <a class="primary-link" href="#resources">Browse resources <span aria-hidden="true">↓</span></a>
+        <div class="hero-decoration" aria-hidden="true">
+          <span class="ring ring-one"></span>
+          <span class="ring ring-two"></span>
+          <span class="ring ring-three"></span>
+          <span class="ring-center"></span>
+        </div>
+      </section>
+
+      <section class="resources-section" id="resources" aria-labelledby="resources-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">THE COLLECTION</p>
+            <h2 id="resources-title">Useful links<span>.</span></h2>
+          </div>
+          <label class="search-wrap">
+            <span class="visually-hidden">Search resources</span>
+            <span aria-hidden="true">⌕</span>
+            <input id="resource-search" type="search" placeholder="Find a resource" autocomplete="off">
+          </label>
+        </div>
+
+        <div class="resource-grid" id="resource-list">
+          <article class="resource-card" data-search="github repository nrfbox project">
+            <div class="card-top">
+              <span class="card-icon github-icon" aria-hidden="true">GH</span>
+              <span class="card-type">GITHUB REPOSITORY</span>
+            </div>
+            <h3>nRFBox</h3>
+            <p>Explore the project repository and its documentation on GitHub.</p>
+            <a class="card-link" href="https://github.com/cifertech/nrfbox" target="_blank" rel="noopener noreferrer">
+              View repository <span aria-hidden="true">↗</span>
+            </a>
+          </article>
+
+          <article class="resource-card" data-search="youtube video watch">
+            <div class="card-top">
+              <span class="card-icon video-icon" aria-hidden="true">▶</span>
+              <span class="card-type">VIDEO</span>
+            </div>
+            <h3>Watch the video</h3>
+            <p>Open the related video on YouTube.</p>
+            <a class="card-link" href="https://youtu.be/2hlwy87KtW4?si=3cGIHH08m-q8q3et" target="_blank" rel="noopener noreferrer">
+              Open on YouTube <span aria-hidden="true">↗</span>
+            </a>
+          </article>
+
+          <article class="resource-card" data-search="code origin source bluetooth esp32">
+            <div class="card-top">
+              <span class="card-icon source-icon" aria-hidden="true">&lt;/&gt;</span>
+              <span class="card-type">CODE ORIGIN</span>
+            </div>
+            <h3>Original source</h3>
+            <p>Visit the source page shared for this project.</p>
+            <a class="card-link" href="https://smoochiee.github.io/Bluetooth-jammer-esp32/flash1" target="_blank" rel="noopener noreferrer">
+              View source page <span aria-hidden="true">↗</span>
+            </a>
+          </article>
+        </div>
+        <p class="empty-state" id="empty-state" hidden>No resources match that search.</p>
+      </section>
+    </main>
+
+    <dialog class="password-dialog" id="password-dialog" aria-labelledby="password-title">
+      <form id="password-form">
+        <p class="eyebrow">LINK ACCESS</p>
+        <h2 id="password-title">Enter password<span>.</span></h2>
+        <p class="dialog-copy">Enter the password to open this resource.</p>
+        <label class="password-label" for="resource-password">Password</label>
+        <input id="resource-password" name="password" type="password" autocomplete="off" required>
+        <p class="password-error" id="password-error" role="alert" hidden>Access denied. The password is incorrect.</p>
+        <div class="dialog-actions">
+          <button class="cancel-button" id="cancel-access" type="button">Cancel</button>
+          <button class="unlock-button" type="submit">Unlock link <span aria-hidden="true">↗</span></button>
+        </div>
+      </form>
+    </dialog>
+
+    <footer class="site-footer">
+      <p>For learning and authorized experimentation. Follow local laws and avoid disrupting devices or services.</p>
+      <p>© <span id="current-year"></span> Signal Lab</p>
+    </footer>
+  </body>
+</html>
